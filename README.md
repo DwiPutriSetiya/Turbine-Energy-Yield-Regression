@@ -30,7 +30,7 @@ Descriptive statistics are available in Section 2.1 of the notebook.
 The diagram below summarizes the research process, from raw data to the final report.
 
 <p align="center">
-  <img src="workflow.png" alt="Research workflow" width="500">
+  <img src="Output/Workflow.png" alt="Research workflow" width="500">
 </p>
 
 1. **Data collection:** combine five yearly files (2011–2015) from the UCI Machine Learning Repository.
