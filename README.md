@@ -129,6 +129,17 @@ gas-turbine-tey-regression/
 ## 📄 License
 
 The code is released under the MIT License. The dataset is provided by the UCI Machine Learning Repository under the CC BY 4.0 license.
+## 👥 Authors
 
+Group 3, Statistical Machine Learning
 
+| Name | Student ID (NRP) |
+|---|---|
+| Dwi Putri Setiya Wicaksono | 5003241164 |
+| Reva Nurhidayah | 5003241047 |
+| Gita Zhafira Ardianti | 5003241114 |
+| Sharah Pudjiani Putri Nuryanto | 5003241187 |
+| Widya Nessa Pratama | 5003241118 |
+| Naurah Aqillah Maheshwari | 5003241142 |
 
+Department of Statistics, Sepuluh Nopember Institute of Technology, Surabaya, Indonesia
