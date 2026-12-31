@@ -62,7 +62,7 @@ The diagram below summarizes the research process, from raw data to the final re
 ### Variable importance
 
 <p align="center">
-  <img src="permutation_importance_stacking.png" alt="Permutation importance of the Stacking model" width="600">
+  <img src="Permutation Importance.png" alt="Permutation importance of the Stacking model" width="600">
 </p>
 
 CDP, TIT, GTEP, and AT contribute most to the predictions, while CO and NOx add very little.
