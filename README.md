@@ -27,20 +27,17 @@ Descriptive statistics are available in Section 2.1 of the notebook.
 
 ## 🔄 Workflow
 
-The diagram below summarizes the research process, from raw data to the final report.
-
 <p align="center">
-  <img src="Output/Workflow.png" alt="Research workflow" width="500">
+  <img src="Output/Workflow.png" alt="Research workflow" width="300">
 </p>
 
-1. **Data collection:** combine five yearly files (2011–2015) from the UCI Machine Learning Repository.
-2. **Exploratory data analysis:** examine distributions, correlations, multicollinearity, and nonlinear patterns.
-3. **Preprocessing:** remove duplicate rows, split the data into 80% training and 20% test sets, and standardize the variables.
-4. **Hyperparameter tuning:** tune Elastic Net, MARS, SVR, MLP, and Gradient Boosting with 5-fold cross-validation.
-5. **Stacking:** combine the five tuned models into a Stacking ensemble.
-6. **Model evaluation:** compare all six models on the test set using RMSE, MAE, and R².
-7. **Best model analysis:** examine the predictions, residuals, and permutation importance of the best model.
-8. **Conclusion:** summarize the findings in the final report.
+1. **Data collection and EDA**: The UCI gas turbine data from 2011–2015 are loaded and explored to understand the characteristics of each variable.
+2. **Preprocessing**: Duplicate entries are removed, the data are split into training and testing sets with an 80:20 ratio, and the features are standardized.
+3. **Hyperparameter tuning**: Five base models are tuned using 5-fold cross-validation. This step is repeated until all base models have been tuned.
+4. **Stacking model**: The tuned base models are combined to build a Stacking model.
+5. **Model evaluation**: Six models, consisting of the five base models and the Stacking model, are compared using RMSE, MAE, and R².
+6. **Best model analysis and reporting**: The best model is analyzed further, then the conclusions and report are prepared.
+The diagram below summarizes the research process, from raw data to the final report.
 
 ## 🏆 Results
 
